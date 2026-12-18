@@ -1,0 +1,23 @@
+{
+  "schema": "shionami/connections-1",
+  "connections": [
+    {
+      "id": "aroki.animesaturn",
+      "engine": "series",
+      "name": "AnimeSaturn",
+      "kind": "anime",
+      "source": "https://www.animesaturn.net",
+      "version": "1.0.0",
+      "format": "Anime series and films"
+    },
+    {
+      "id": "aroki.animeworld",
+      "engine": "series",
+      "name": "AnimeWorld",
+      "kind": "anime",
+      "source": "https://www.animeworld.ac",
+      "version": "1.0.0",
+      "format": "Anime series and films"
+    }
+  ]
+}
